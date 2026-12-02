@@ -661,6 +661,19 @@
       "enabled": true
     },
     {
+      "id": "hunyuan-research",
+      "name": "腾讯混元研究版 (Hy4-Flash)",
+      "status": "passthrough",
+      "baseUrl": "https://hunyuan.tencent.com/research/hy4-flash",
+      "protocol": "openai",
+      "note": "腾讯混元研究版，Hy4-Flash 模型端点，OpenAI 兼容协议",
+      "keys": [],
+      "models": [
+        "hy4-flash"
+      ],
+      "enabled": true
+    },
+    {
       "id": "qoder_cn",
       "name": "Qoder CN (通义千问编程)",
       "status": "ported",

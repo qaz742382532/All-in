@@ -126,6 +126,10 @@ public final class ProviderEndpointProbe {
             new Endpoint("api", "模型目录", "https://api.hunyuan.cloud.tencent.com/v1/models", "OPTIONS"),
             new Endpoint("api", "推理服务", "https://api.hunyuan.cloud.tencent.com/v1/chat/completions", "OPTIONS"),
         });
+        catalog.put("hunyuan-research", new Endpoint[] {
+            new Endpoint("api", "Hy4-Flash 模型目录", "https://hunyuan.tencent.com/research/hy4-flash/models", "OPTIONS"),
+            new Endpoint("api", "Hy4-Flash 推理服务", "https://hunyuan.tencent.com/research/hy4-flash/chat/completions", "OPTIONS"),
+        });
         catalog.put("loomy", new Endpoint[] {
             new Endpoint("website", "网页入口", "https://loomyad.xunfei.cn/", "GET"),
             new Endpoint("api", "模型 API", "https://loomyad.xunfei.cn/api/v1/chat/completions", "OPTIONS"),

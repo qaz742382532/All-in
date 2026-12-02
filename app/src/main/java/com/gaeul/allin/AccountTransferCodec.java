@@ -19,7 +19,7 @@ final class AccountTransferCodec {
             "deepseek", "siliconflow", "openai", "anthropic", "openrouter", "tencent", "qoder_cn", "cline",
             "codex", "antigravity", "github-copilot", "minimax-code"));
     private static final Set<String> KEY_PROVIDERS = new HashSet<>(Arrays.asList(
-            "workbuddy-ai", "deepseek", "siliconflow", "openai", "anthropic", "openrouter", "tencent"));
+            "workbuddy-ai", "deepseek", "siliconflow", "openai", "anthropic", "openrouter", "tencent", "hunyuan-research"));
     private static final Set<String> GLOBAL_FIELDS = new HashSet<>(Arrays.asList(
             "server", "providers", "groups", "guard", "privacy", "network", "proxy", "headers", "baseUrl",
             "endpoint", "endpoints", "script", "command", "__proto__", "constructor", "prototype"));

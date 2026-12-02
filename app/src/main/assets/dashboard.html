@@ -1721,6 +1721,15 @@
           <div id="models-tags-loomy" style="display:flex;gap:6px;flex-wrap:wrap;max-height:128px;overflow-y:auto;padding:2px;"></div>
         </div>
 
+        <!-- 腾讯混元研究版 Hy4-Flash -->
+        <div class="card" data-provider-id="hunyuan-research" style="border:1px solid var(--card-border);background:#131622;border-radius:16px;padding:18px 20px;">
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;"><span data-provider-logo="hunyuan-research"></span><b>腾讯混元研究版 (Hy4-Flash)</b></div>
+          <div style="font-size:0.75rem;color:var(--text-muted);margin-bottom:10px;">OpenAI 兼容协议 · 基于 https://hunyuan.tencent.com/research/hy4-flash 端点</div>
+          <button class="btn btn-outline" onclick="manageProviderAccounts('hunyuan-research')">管理 Key</button>
+          <button id="endpoint-probe-button-hunyuan-research" class="btn btn-outline" onclick="providerEndpointProbe('hunyuan-research')">端点探测</button>
+          <div id="endpoint-probe-status-hunyuan-research" role="status" aria-live="polite" style="font-size:0.74rem;overflow-wrap:anywhere;">仅探测官方固定地址，不改变路由。</div>
+        </div>
+
         <!-- 3. 妙手 CatPaw -->
         <div class="card" style="border: 1px solid var(--card-border); background: #131622; border-radius: 16px; padding: 18px 20px; margin-bottom: 0;">
           <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 14px;">
@@ -2975,7 +2984,7 @@
 
     // Pre-login endpoint probes share the native gateway's network policy.
     const endpointProbePending = new Set();
-    const ENDPOINT_PROBE_PROVIDERS = new Set(['workbuddy','workbuddy-ai','raccoon','catpaw','deepseek_web','zcode','qoder_cn','cline','codex','antigravity','trae-cn','github-copilot','minimax-code','deepseek','siliconflow','openai','anthropic','openrouter','tencent','loomy']);
+    const ENDPOINT_PROBE_PROVIDERS = new Set(['workbuddy','workbuddy-ai','raccoon','catpaw','deepseek_web','zcode','qoder_cn','cline','codex','antigravity','trae-cn','github-copilot','minimax-code','deepseek','siliconflow','openai','anthropic','openrouter','tencent','hunyuan-research','loomy']);
     const endpointProbeState = new Map();
     const endpointProbeScope = '仅探测官方固定地址，不代表用户自定义 base、地区或动态项目的实际地址；不改变路由。';
     function hydrateEndpointProbe(provider) {
@@ -8476,7 +8485,7 @@
       'minimax-code': 'minimax-code.svg', 'openai': 'openai.svg',
       'openrouter': 'openrouter.svg', 'qoder_cn': 'qoder_cn.svg',
       'raccoon': 'raccoon.svg', 'runable': 'runable.svg',
-      'siliconflow': 'siliconflow.svg', 'tencent': 'tencent.svg',
+      'siliconflow': 'siliconflow.svg', 'tencent': 'tencent.svg', 'hunyuan-research': 'tencent.svg',
       'trae-cn': 'trae-cn.svg', 'wenxin_web': 'wenxin_web.svg',
       'workbuddy-ai': 'workbuddy-ai.svg', 'workbuddy': 'workbuddy.svg',
       'zcode': 'zcode.png',
@@ -8911,7 +8920,7 @@
       if (typeof retry === 'function') retry();
     }
 
-    const ACCOUNT_FILE_PROVIDERS = new Set(['zcode','workbuddy','workbuddy-ai','trae-cn','catpaw','deepseek_web','raccoon','loomy','deepseek','siliconflow','openai','anthropic','openrouter','tencent','qoder_cn','cline','codex','antigravity','github-copilot','minimax-code']);
+    const ACCOUNT_FILE_PROVIDERS = new Set(['zcode','workbuddy','workbuddy-ai','trae-cn','catpaw','deepseek_web','raccoon','loomy','deepseek','siliconflow','openai','anthropic','openrouter','tencent','hunyuan-research','qoder_cn','cline','codex','antigravity','github-copilot','minimax-code']);
     function openAccountFileTransfer(providerId, action) {
       if (!ACCOUNT_FILE_PROVIDERS.has(providerId) || !['import','export'].includes(action)) {
         showToast('此供应商尚不支持账号文件迁移'); return false;

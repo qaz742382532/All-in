@@ -15701,7 +15701,7 @@ public class GatewayServer extends NanoHTTPD {
     private boolean isStandardProvider(String providerId) {
         return "deepseek".equals(providerId) || "siliconflow".equals(providerId)
             || "openai".equals(providerId) || "openrouter".equals(providerId)
-            || "tencent".equals(providerId) || "anthropic".equals(providerId);
+            || "tencent".equals(providerId) || "hunyuan-research".equals(providerId) || "anthropic".equals(providerId);
     }
 
     /** ZCode（GLM Coding）的 OpenAI 兼容 /models，直接列出该 key 可用的模型 */
